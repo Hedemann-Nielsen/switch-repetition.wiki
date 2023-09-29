@@ -1,7 +1,6 @@
-# Jeg vil lære switch bedre at kende
-
-Jeg har spurgt chat GPT om 2 opgaver  for at lære at bruge switch i javascript.
-Den kom frem med følgende, som jeg vil forsøge at løse:
+## Switch repetation
+    Jeg har spurgt chat GPT om 2 opgaver  for at lære at bruge switch i javascript.
+    Den kom frem med følgende, som jeg vil forsøge at løse:
 
     1. Lav et program, der tager et tal som input fra brugeren og bruger en switch-sætning til at vise en besked baseret på tallet. For eksempel, hvis brugeren indtaster 1, skal programmet vise "Du indtastede ét", hvis brugeren indtaster 2, skal programmet vise "Du indtastede to", og så videre.
 
